@@ -1,297 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jose Manuel Lopez del Rio - CV</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0 auto;
-            max-width: 800px;
-            padding: 20px;
-            text-align: left;
-            background-image: url('assets/white-background.jpg'); /* Add background image */
-            background-size: cover; /* Ensure the background covers the entire page */
-            background-position: center; /* Center the background image */
-            background-repeat: no-repeat; /* Prevent the image from repeating */
-            background-attachment: fixed; /* Keep the background fixed while scrolling */
-            color: #333; /* Default text color */
-        }
-        h1 {
-            color: #2c3e50; /* Dark blue for the name */
-            margin-bottom: 10px;
-            font-size: 2.5em; /* Larger font size for the name */
-        }
-        h2 {
-            color: #3498db; /* Blue for section titles */
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 5px;
-            margin-top: 30px;
-        }
-        h3 {
-            color: #34495e; /* Dark gray for subsection titles */
-        }
-        .header {
-            display: flex;
-            align-items: center;
-            margin-bottom: 20px;
-            background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background for header */
-            padding: 10px;
-            border-radius: 10px; /* Rounded corners for the header */
-        }
-        .header img {
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
-            margin-right: 20px;
-        }
-        .header-info {
-            flex-grow: 1;
-        }
-        .header-info h1 {
-            margin: 0;
-            color: #2c3e50; /* Dark blue for the name */
-        }
-        .header-info p {
-            margin: 5px 0 0 0;
-            color: #7f8c8d; /* Gray for email and LinkedIn */
-            text-align: left;
-        }
-        .header-info a {
-            color: #3498db; /* Blue for links */
-            text-decoration: none;
-        }
-        .header-info a:hover {
-            text-decoration: underline;
-        }
-        .section {
-            margin-bottom: 30px;
-            background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background for sections */
-            padding: 20px;
-            border-radius: 10px; /* Rounded corners for sections */
-        }
-        .skills-list {
-            list-style-type: none;
-            padding: 0;
-        }
-        .skills-list li {
-            display: inline-block;
-            margin-right: 10px;
-            margin-bottom: 10px;
-            padding: 5px 10px;
-            background-color: #f4f4f4;
-            border-radius: 5px;
-        }
-        .certification {
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-        }
-        .certification img {
-            margin-right: 10px;
-        }
-        .experience, .education {
-            display: flex;
-            align-items: flex-start;
-            margin-bottom: 20px;
-        }
-        .experience img, .education img {
-            margin-right: 20px;
-            width: 100px;
-        }
-        .languages {
-            display: flex;
-            align-items: center;
-            margin-bottom: 20px;
-        }
-        .languages img {
-            margin-right: 10px;
-            width: 30px;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Jose Manuel Lopez del Rio is a cloud, platform and DevOps engineer working across Azure, Kubernetes, automation and security.">
+  <title>Jose Manuel Lopez del Rio | Cloud & Platform Engineer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="header">
-            <img src="assets/Fotoperfil.jpg" alt="Profile Picture">
-            <div class="header-info">
-                <h1>Jose Manuel Lopez del Rio</h1>
-                <p>Email: <a href="mailto:josemanuelori@gmail.com">josemanuelori@gmail.com</a></p>
-                <p>LinkedIn: <a href="https://www.linkedin.com/in/jose-manuel-lopez-del-rio-87059819b/">View profile</a></p>
-                <p><a href="CV%20-%20JoseManuelLopezDelRio.pdf" target="_blank" download>Download my CV (PDF)</a></p>
-            </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Jose Manuel Lopez del Rio, back to top"><span class="brand-mark">JL</span><span>Jose Manuel <strong>Lopez del Rio</strong></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#about">About</a>
+        <a class="nav-contact" href="mailto:josemanuelori@gmail.com">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Cloud · Platform · DevOps</p>
+          <h1 id="hero-title">Building the platforms <em>behind what’s next.</em></h1>
+          <p class="hero-lede">I’m Jose Manuel Lopez del Rio, a Senior Cloud DevOps / Platform Engineer focused on reliable Azure infrastructure, automation, observability and secure delivery.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#expertise">Explore my expertise</a><a class="button button-outline" href="CV%20-%20JoseManuelLopezDelRio.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div>
+          <div class="hero-links"><a href="https://www.linkedin.com/in/jose-manuel-lopez-del-rio-87059819b/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:josemanuelori@gmail.com">Email me ↗</a></div>
         </div>
-    </header>
-
-    <section class="section">
-        <h2>Work Experience</h2>
-        
-        <div class="experience">
-            <img src="assets/Zurich.png" alt="Zurich Insurance Logo">
-            <div>
-                <h3>Zurich Insurance - Senior Cloud DevOps/Platform Engineer</h3>
-                <p><strong>May 2023 - Present</strong></p>
-                <ul>
-                    <li>Key member of Zurich's main Platform team, managing and optimizing the entire Azure infrastructure.</li>
-                    <li>Lead initiatives in maintenance, observability, and automation to enhance performance and reliability of the Azure Landing Zone.</li>
-                    <li>Design and implement new platform features, ensuring scalability, security, and operational efficiency, including AI-assisted automation and observability.</li>
-                    <li>Develop AI-driven operational tooling and cloud workflows for smarter incident response and infrastructure management.</li>
-                    <li>Collaborate with development teams and business units to streamline cloud operations and enable seamless application deployment.</li>
-                </ul>
-            </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="portrait-frame"><img src="assets/Fotoperfil.jpg" alt="Jose Manuel Lopez del Rio" width="800" height="800"></div>
+          <div class="visual-card visual-card-top"><span class="visual-card-dot"></span><span>Cloud platforms<br><strong>built to scale</strong></span></div>
+          <div class="visual-card visual-card-bottom"><span class="visual-card-symbol" aria-hidden="true">{ }</span><span>Automation<br><strong>at every layer</strong></span></div>
         </div>
-        
-        <div class="experience">
-            <img src="assets/UST.png" alt="UST Logo">
-            <div>
-                <h3>UST - DevOps and Infrastructure Specialist</h3>
-                <p><strong>April 2021 - May 2023</strong></p>
-                <ul>
-                    <li>Part of the UST Tech Leads team, supporting one of the largest global retail projects, Walgreens.</li>
-                    <li>Architected and implemented CI/CD pipelines to automate deployment and maintenance of microservices in Kubernetes clusters.</li>
-                    <li>Designed and optimized cloud-native solutions, ensuring high availability, scalability, and observability for AI/analytics workloads.</li>
-                    <li>Provided expertise in Infrastructure as Code (IaC), security best practices, and performance tuning for cloud-based applications.</li>
-                </ul>
-            </div>
-        </div>
-        
-        <div class="experience">
-            <img src="assets/Unit4.PNG" alt="Unit4 Logo">
-            <div>
-                <h3>Unit4 - Cloud Engineer</h3>
-                <p><strong>October 2020 - April 2021</strong></p>
-                <ul>
-                    <li>Managed and maintained Azure-based infrastructure, including virtual machines, SQL databases, and application services.</li>
-                    <li>Oversaw application deployments, upgrades, and performance monitoring to ensure seamless operation.</li>
-                    <li>Developed automation scripts to enhance infrastructure provisioning and management efficiency.</li>
-                    <li>Provided troubleshooting and technical support, minimizing downtime and ensuring high availability.</li>
-                </ul>
-            </div>
-        </div>
-        
-        <div class="experience">
-            <img src="assets/wazuh.png" alt="Wazuh Logo">
-            <div>
-                <h3>Wazuh - IT Security Engineer</h3>
-                <p><strong>June 2019 - October 2020</strong></p>
-                <ul>
-                    <li>Led security tool deployments, system health monitoring, and infrastructure optimization initiatives.</li>
-                    <li>Managed Linux-based security solutions, including Elasticsearch, Kibana, and Wazuh’s SIEM software.</li>
-                    <li>Designed and implemented integrations with cloud platforms such as AWS and Azure to enhance security posture.</li>
-                    <li>Provided expertise in security architecture, ensuring compliance with industry best practices and standards.</li>
-                </ul>
-            </div>
-        </div>
+      </div>
+      <div class="shell hero-footer"><span>Currently at Zurich Insurance</span><span>Scroll to explore ↓</span></div>
     </section>
-
-    <section class="section">
-        <h2>Licenses & Certifications</h2>
-        
-        <div class="certification">
-            <img src="assets/azure-devops-expert.png" alt="Microsoft Certified: DevOps Engineer Expert" width="50">
-            <div>
-                <strong>Microsoft Certified: DevOps Engineer Expert</strong> - July 2022
-                <br>
-                <a href="https://www.credly.com/badges/b3c83455-3aab-4262-ae62-3cf3a3ecf4c9/public_url" target="_blank">View certificate</a>
-            </div>
+    <section class="section intro-section" id="expertise" aria-labelledby="expertise-title">
+      <div class="shell">
+        <div class="section-heading"><p class="eyebrow">What I do</p><h2 id="expertise-title">Engineering that connects <em>infrastructure and impact.</em></h2><p>I work across the platform lifecycle, from cloud foundations to the tooling that helps teams ship and operate with confidence.</p></div>
+        <div class="focus-grid">
+          <article class="focus-card"><span class="focus-icon" aria-hidden="true">☁</span><h3>Cloud & platform</h3><p>Azure infrastructure, landing zones and cloud-native architecture designed for resilient operations.</p><span class="focus-tags">Azure · AWS · Kubernetes</span></article>
+          <article class="focus-card"><span class="focus-icon" aria-hidden="true">⌘</span><h3>Automation & delivery</h3><p>Infrastructure as Code and delivery pipelines that make deployments more repeatable and maintainable.</p><span class="focus-tags">Terraform · CI/CD · Python</span></article>
+          <article class="focus-card"><span class="focus-icon" aria-hidden="true">◎</span><h3>Observability & security</h3><p>Monitoring, incident response and security practices woven into the platform from the start.</p><span class="focus-tags">Elastic · Wazuh · DevSecOps</span></article>
+          <article class="focus-card"><span class="focus-icon" aria-hidden="true">✳</span><h3>AI-assisted operations</h3><p>Exploring intelligent workflows that support infrastructure management and operational decisions.</p><span class="focus-tags">Generative AI · MLOps · Automation</span></article>
         </div>
-        
-        <div class="certification">
-            <img src="assets/azure-administrator.png" alt="Microsoft Certified: Azure Administrator Associate" width="50">
-            <div>
-                <strong>Microsoft Certified: Azure Administrator Associate</strong> - June 2022
-                <br>
-                <a href="https://www.credly.com/badges/a2870a2f-3d7d-4a70-9618-cdc2eb1ce71c/public_url" target="_blank">View certificate</a>
-            </div>
-        </div>
-        
-        <div class="certification">
-            <img src="assets/azure-fundamentals.png" alt="Microsoft Certified: Azure Fundamentals" width="50">
-            <div>
-                <strong>Microsoft Certified: Azure Fundamentals</strong> - February 2021
-                <br>
-                <a href="https://www.youracclaim.com/badges/bef429aa-200e-4f97-8890-d790085c1b4e/public_url" target="_blank">View certificate</a>
-            </div>
-        </div>
-    
-        <div class="certification">
-            <img src="assets/stanforduniversity.png" alt="Machine Learning" width="50">
-            <div>
-                <strong>Machine Learning</strong> - December 2020
-                <br>
-                <a href="https://coursera.org/share/b12ed67a25f400ebe9ddffa34c88cdaa" target="_blank">View certificate</a>
-            </div>
-        </div>
+      </div>
     </section>
-
-    <section class="section">
-        <h2>Education</h2>
-        
-        <div class="education">
-            <img src="assets/University.png" alt="University of Granada Logo">
-            <div>
-                <h3>Bachelor's Degree in Telecommunication Engineering</h3>
-                <p><strong>University of Granada, ETSIIT</strong> - July 2020</p>
-            </div>
-        </div>
-
-        <div class="education">
-            <img src="assets/edge-computing.png" alt="Edge Computing Project">
-            <div>
-                <h3>Edge Computing Bachelor's Degree Final Project</h3>
-                <p><strong>University of Granada, ETSIIT</strong></p>
-                <p>Maximum rating in degree's final project related to an Edge computing new design: Architecture and Edge computing logic.</p>
-            </div>
-        </div>
+    <section class="section skills-section" aria-labelledby="skills-title">
+      <div class="shell">
+        <div class="skills-heading"><div><p class="eyebrow">The toolkit</p><h2 id="skills-title">Explore my skills.</h2></div><p>Filter by discipline or search for a tool. Select a skill to see how it fits my work.</p></div>
+        <div class="skill-controls"><div class="filter-list" role="group" aria-label="Filter skills"><button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">All skills</button><button type="button" class="filter-button" data-filter="cloud" aria-pressed="false">Cloud & platform</button><button type="button" class="filter-button" data-filter="delivery" aria-pressed="false">Delivery</button><button type="button" class="filter-button" data-filter="code" aria-pressed="false">Code & data</button><button type="button" class="filter-button" data-filter="security" aria-pressed="false">Security & ops</button></div><label class="skill-search"><span aria-hidden="true">⌕</span><span class="sr-only">Search skills</span><input id="skill-search" type="search" placeholder="Search skills" autocomplete="off"></label></div>
+        <p class="results-count" id="results-count" role="status" aria-live="polite"></p>
+        <div class="skills-grid" id="skills-grid"></div>
+        <noscript><p>Skills include Azure, AWS, Kubernetes, Docker, Terraform, CI/CD, Python, Bash, SQL, Elasticsearch, Kibana and cybersecurity. Enable JavaScript to explore and filter the full toolkit.</p></noscript>
+        <p class="empty-state" id="empty-state" hidden>No skills match that search. Try another term or category.</p>
+        <div class="skill-detail" id="skill-detail" hidden tabindex="-1" aria-live="polite"><div><p class="eyebrow">Skill in context</p><h3 id="detail-title"></h3><p id="detail-description"></p></div><button type="button" class="detail-close" id="detail-close" aria-label="Close skill details">×</button></div>
+      </div>
     </section>
-
-    <section class="section">
-        <h2>Skills and Tools</h2>
-        <ul class="skills-list">
-            <li><img src="assets/ai.jpg" alt="Generative AI" width="20"> Generative AI / LLM workflows</li>
-            <li><img src="assets/Azure.png" alt="Azure" width="20"> Azure</li>
-            <li><img src="assets/k-logo.png" alt="Kubernetes" width="20"> Kubernetes</li>
-            <li><img src="assets/Azure.png" alt="Azure DevOps" width="20"> Azure DevOps</li>
-            <li><img src="assets/bash.png" alt="Bash" width="20"> Bash</li>
-            <li><img src="assets/python.png" alt="Python" width="20"> Python</li>
-            <li><img src="assets/docker.png" alt="Docker" width="20"> Docker</li>
-            <li><img src="assets/terraform.png" alt="Terraform" width="20"> Terraform / Terraform Cloud</li>
-            <li><img src="assets/helm.png" alt="Helm" width="20"> Helm</li>
-            <li><img src="assets/ansible.png" alt="Ansible" width="20"> Ansible</li>
-            <li><img src="assets/Jenkins.png" alt="Jenkins" width="20"> Jenkins</li>
-            <li><img src="assets/Spinnaker.png" alt="Spinnaker" width="20"> Spinnaker</li>
-            <li><img src="assets/networking.jpg" alt="Network Architecture" width="20"> Network Architecture</li>
-            <li><img src="assets/sql.png" alt="SQL" width="20"> SQL</li>
-            <li><img src="assets/cybersecurity.png" alt="Cyber Security" width="20"> Cyber Security</li>
-            <li><img src="assets/C.png" alt="C" width="20"> C</li>
-            <li><img src="assets/powershell.png" alt="Powershell" width="20"> Powershell</li>
-            <li><img src="assets/elasticsearch.png" alt="Elasticsearch" width="20"> Elasticsearch</li>
-            <li><img src="assets/kibana.png" alt="Kibana" width="20"> Kibana</li>
-            <li><img src="assets/kafka.png" alt="Kafka" width="20"> Kafka</li>
-            <li><img src="assets/apigee.png" alt="Apigee" width="20"> Apigee</li>
-            <li><img src="assets/aws.png" alt="AWS" width="20"> AWS</li>
-            <li><img src="assets/java.png" alt="Java" width="20"> Java</li>
-            <li><img src="assets/Calm.png" alt="C#" width="20"> C#</li>
-        </ul>
-    </section>
-
-    <section class="section">
-        <h2>Languages</h2>
-        <div class="languages">
-            <img src="assets/gb.png" alt="English">
-            <p>Professional user</p>
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="shell experience-layout"><div class="section-heading experience-intro"><p class="eyebrow">Career journey</p><h2 id="experience-title">Experience across the <em>cloud stack.</em></h2><p>From security engineering to platform leadership, each role has shaped how I build dependable systems.</p><a class="text-link" href="CV%20-%20JoseManuelLopezDelRio.pdf" download>Download the full CV ↓</a></div>
+        <div class="timeline">
+          <article class="role"><div class="role-head"><img src="assets/Zurich.png" alt="" loading="lazy"><div><p class="role-date">May 2023 – Present</p><h3>Senior Cloud DevOps / Platform Engineer</h3><p class="role-company">Zurich Insurance</p></div></div><p>Supporting Zurich’s main platform team and its Azure infrastructure, with a focus on the Azure Landing Zone, operational reliability and automation.</p><ul><li>Lead maintenance, observability and automation initiatives.</li><li>Design platform features for scalability, security and operational efficiency.</li><li>Develop AI-assisted tooling and cloud workflows for infrastructure management and incident response.</li></ul></article>
+          <article class="role"><div class="role-head"><img src="assets/UST.png" alt="" loading="lazy"><div><p class="role-date">April 2021 – May 2023</p><h3>DevOps & Infrastructure Specialist</h3><p class="role-company">UST</p></div></div><p>Worked with the tech leads team on a global retail project for Walgreens.</p><ul><li>Built CI/CD pipelines for microservices running in Kubernetes.</li><li>Designed cloud-native infrastructure with availability and observability in mind.</li><li>Applied Infrastructure as Code, security practices and performance tuning.</li></ul></article>
+          <article class="role"><div class="role-head"><img src="assets/Unit4.PNG" alt="" loading="lazy"><div><p class="role-date">October 2020 – April 2021</p><h3>Cloud Engineer</h3><p class="role-company">Unit4</p></div></div><p>Managed Azure virtual machines, SQL databases and application services.</p><ul><li>Supported deployments, upgrades and performance monitoring.</li><li>Automated infrastructure provisioning and management.</li></ul></article>
+          <article class="role"><div class="role-head"><img src="assets/wazuh.png" alt="" loading="lazy"><div><p class="role-date">June 2019 – October 2020</p><h3>IT Security Engineer</h3><p class="role-company">Wazuh</p></div></div><p>Deployed and operated Linux-based security solutions, including Wazuh SIEM, Elasticsearch and Kibana.</p><ul><li>Integrated security tooling with AWS and Azure.</li><li>Worked on monitoring, infrastructure optimization and security architecture.</li></ul></article>
         </div>
-        <div class="languages">
-            <img src="assets/es.png" alt="Spanish">
-            <p>Native speaker</p>
-        </div>
+      </div>
     </section>
-
-    <section class="section">
-        <h2>About Me</h2>
-        <p>I am passionate about AI, automation, software architecture, and design implementations. I enjoy building AI-ready platforms, MLOps pipelines, and intelligent systems that improve operations and decision-making. I love problem-solving, discovering, and constantly learning new things. My main goal is to always keep learning and growing both professionally and personally.</p>
-    </section>
+    <section class="section credentials-section" id="credentials" aria-labelledby="credentials-title"><div class="shell"><div class="section-heading"><p class="eyebrow">Learning & recognition</p><h2 id="credentials-title">Credentials that back <em>the work.</em></h2></div><div class="credential-grid">
+      <a class="credential-card" href="https://www.credly.com/badges/b3c83455-3aab-4262-ae62-3cf3a3ecf4c9/public_url" target="_blank" rel="noopener noreferrer"><img src="assets/azure-devops-expert.png" alt="" loading="lazy"><span><small>Microsoft · July 2022</small><strong>DevOps Engineer Expert</strong><span>View certificate ↗</span></span></a>
+      <a class="credential-card" href="https://www.credly.com/badges/a2870a2f-3d7d-4a70-9618-cdc2eb1ce71c/public_url" target="_blank" rel="noopener noreferrer"><img src="assets/azure-administrator.png" alt="" loading="lazy"><span><small>Microsoft · June 2022</small><strong>Azure Administrator Associate</strong><span>View certificate ↗</span></span></a>
+      <a class="credential-card" href="https://www.youracclaim.com/badges/bef429aa-200e-4f97-8890-d790085c1b4e/public_url" target="_blank" rel="noopener noreferrer"><img src="assets/azure-fundamentals.png" alt="" loading="lazy"><span><small>Microsoft · February 2021</small><strong>Azure Fundamentals</strong><span>View certificate ↗</span></span></a>
+      <a class="credential-card" href="https://coursera.org/share/b12ed67a25f400ebe9ddffa34c88cdaa" target="_blank" rel="noopener noreferrer"><img src="assets/stanforduniversity.png" alt="" loading="lazy"><span><small>Stanford University · December 2020</small><strong>Machine Learning</strong><span>View certificate ↗</span></span></a>
+    </div></div></section>
+    <section class="section about-section" id="about" aria-labelledby="about-title"><div class="shell about-grid"><div><p class="eyebrow">Beyond the role</p><h2 id="about-title">Curious by nature. <em>Practical by design.</em></h2><p>I enjoy solving problems, learning new technologies and turning complex infrastructure into systems teams can rely on. I’m especially interested in AI, automation, software architecture and the intersection of cloud platforms with intelligent operations.</p><p>My background is in Telecommunication Engineering from the University of Granada, where my final project explored edge computing architecture and logic.</p></div><div class="about-aside"><div class="about-item"><span>01</span><div><h3>Education</h3><p>Bachelor’s Degree in Telecommunication Engineering<br>University of Granada, ETSIIT · 2020</p></div></div><div class="about-item"><span>02</span><div><h3>Languages</h3><p>Spanish · Native<br>English · Professional</p></div></div><div class="about-item"><span>03</span><div><h3>Areas of interest</h3><p>AI-ready platforms, MLOps, edge computing and continuous learning</p></div></div></div></div></section>
+    <section class="contact-section" aria-labelledby="contact-title"><div class="shell contact-inner"><div><p class="eyebrow">Let's connect</p><h2 id="contact-title">Have a platform challenge <em>in mind?</em></h2><p>I’m always open to a conversation about cloud engineering, automation and new ideas.</p></div><a class="button button-light" href="mailto:josemanuelori@gmail.com">Start a conversation</a></div></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>© <span id="year">2026</span> Jose Manuel Lopez del Rio</span><div><a href="https://www.linkedin.com/in/jose-manuel-lopez-del-rio-87059819b/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="CV%20-%20JoseManuelLopezDelRio.pdf" download>CV (PDF)</a><a href="#top">Back to top ↑</a></div></div></footer>
 </body>
 </html>
